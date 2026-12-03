@@ -8,8 +8,8 @@
 - 支持系统：**Android 7.0（API 24）及以上**
 - 下载：[最新 Release](https://github.com/BuZhi-Yu/paperfish-update/releases/latest)
 - APK 文件名：`PaperFish-1.1.0.apk`
-- SHA-256：`DC0C68AEDD4BD1D886EC5120D9375441D4B5A86CCBD14A9E8A7ACC99A1C6B432`
-- 安装包大小：167,008 bytes
+- SHA-256：`013F08E3131CCFCBFA6A13C6F3EC67B1473A137A8518D48C0F6FB95DC975FFFD`
+- 安装包大小：167,036 bytes
 
 ## 下载与安装
 
